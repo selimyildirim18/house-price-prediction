@@ -12,6 +12,8 @@ Predicts apartment sale prices in Üsküdar, Istanbul from scraped listings.
 | Random Forest | 0.61 |
 | Neural network | -0.23 |
 
+Note: I collected the data myself by web scraping Emlakjet, which was one goal of this project. Scraping every listing on the site was not practical, so the dataset has only 300 listings from one district. This limits the scores, especially for the neural network.
+
 ## How to Run
 ```bash
 pip install -r requirements.txt
